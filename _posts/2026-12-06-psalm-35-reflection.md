@@ -13,6 +13,8 @@ A Reflection on Psalm 35
 Tony Guerich · December 6, 2026
 {: .study-byline}
 
+[Also in plain English and Japanese → 詩篇35篇](/psalm-studies/japanese/psalm-35/)
+
 Did we stand at the altar and think we would ever be here?
 
 No.

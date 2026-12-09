@@ -107,3 +107,5 @@ A muzzle he made himself. A hope that is in Someone else.
 <sup id="fn8"><a href="#fnref8">8</a></sup> The Hebrew <bdi lang="he" dir="rtl">נֶאֱלַמְתִּי</bdi> (ne’elamti) is the same word in Hebrew 39:3 and 39:10 (English 39:2 and 9). The BSB translates it “I was speechless” and “I have become mute.” It is an echo of one word, not a point-by-point mirror of the whole psalm.
 
 <sup id="fn9"><a href="#fnref9">9</a></sup> Hebrew of Psalm 39:13: <bdi lang="he" dir="rtl">כִּי גֵר אָנֹכִי עִמָּךְ תּוֹשָׁב כְּכׇל־אֲבוֹתָי</bdi> (MAM), “a foreigner (<bdi lang="he" dir="rtl">גֵּר</bdi>) with You, a stranger (<bdi lang="he" dir="rtl">תּוֹשָׁב</bdi>) like all my fathers.” The ancient Greek translation (the Septuagint, Rahlfs) reads <span lang="grc">πάροικος ἐγώ εἰμι παρὰ σοὶ καὶ παρεπίδημος</span>, “a resident alien with You, and a visitor.” Hebrews 11:13 uses <span lang="grc">παρεπίδημοι</span> (SBLGNT, via MorphGNT). Hebrews does not cite the psalm; the link is the shared word and the shared idea.
+
+Full study: [Daily Psalm Study — Psalm 39](/psalm-studies/psalm-39-study/)

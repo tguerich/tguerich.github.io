@@ -45,7 +45,7 @@ What follows is sobering. Three times David uses the Hebrew word <bdi lang="he" 
 
 Verse 5: man at his best “exists as but a breath.” Verse 6: man “bustles in vain,” heaping up riches “not knowing who will haul them away.” Verse 11: man under God’s correction, “consuming like a moth what he holds dear,” and then, “surely each man is but a vapor.”
 
-The New Testament has echoes. James asks, “What is your life? You are a mist that appears for a little while and then vanishes” (James 4:14, BSB). Jesus warns against treasure on earth “where moth and rust destroy” (Matthew 6:19, BSB). A moth turns up in both. I am not claiming either one is quoting the psalm.<sup id="fnref4"><a href="#fn4">4</a></sup>
+The New Testament has echoes. James asks, “What is your life? You are a mist that appears for a little while and then vanishes” (James 4:14, BSB). Jesus warns against treasure on earth “where moth and rust destroy” (Matthew 6:19, BSB). James has his moth too, a chapter later: “Your riches have rotted and moths have eaten your clothes” (James 5:2, BSB). I am not claiming either one is quoting the psalm.<sup id="fnref4"><a href="#fn4">4</a></sup>
 
 Right in the middle of all this, the psalm turns.
 
@@ -96,7 +96,7 @@ A muzzle he made himself. A hope that is in Someone else.
 
 <sup id="fn3"><a href="#fnref3">3</a></sup> Hevel (<bdi lang="he" dir="rtl">הֶבֶל</bdi>) is at Hebrew 39:6, 7 and 12 (English 39:5, 6, 11), where the BSB reads “a breath,” “in vain,” and “a vapor.” Its basic sense is breath or vapor.
 
-<sup id="fn4"><a href="#fnref4">4</a></sup> James 4:14 and Matthew 6:19–20 are from the BSB. Neither passage quotes Psalm 39. The link is the shared picture of a brief life and treasure that does not last.
+<sup id="fn4"><a href="#fnref4">4</a></sup> James 4:14, James 5:2 and Matthew 6:19–20 are from the BSB. Neither passage quotes Psalm 39. The link is the shared picture of a brief life and treasure that does not last.
 
 <sup id="fn5"><a href="#fnref5">5</a></sup> The Hebrew word is <bdi lang="he" dir="rtl">וָו</bdi> (vav), “hook, peg” (Klein; Jastrow gives “hook” and “the letter vav”). In Exodus 27:10 the Hebrew reads <bdi lang="he" dir="rtl">וָוֵי הָעַמֻּדִים</bdi> (MAM), “the hooks of the posts”; the BSB has “silver hooks and bands on the posts.” The same word is used in Exodus 26:32 and 38:10.
 

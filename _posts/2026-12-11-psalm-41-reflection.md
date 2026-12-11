@@ -123,3 +123,5 @@ Blessed be the LORD, who is gracious to the sick man who has sinned, and who sea
 <sup id="fn6"><a href="#fnref6">6</a></sup> John 12:4–6, John 13:27 and John 13:29 are quoted from the BSB, via bible.helloao.org. John names Judas as the one who received the morsel (John 13:26) and says the Scripture of Psalm 41:9 was to be fulfilled (John 13:18).
 
 <sup id="fn7"><a href="#fnref7">7</a></sup> Psalm 41:13, “Amen and Amen,” closes the first of the five books of the Psalms; the same kind of doxology closes Psalm 72, 89 and 106.
+
+Full study: [Daily Psalm Study — Psalm 41](/psalm-studies/psalm-41-study/)

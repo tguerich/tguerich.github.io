@@ -3,11 +3,13 @@ main:
     url: /
   - title: "Posts"
     url: /posts/
+  - title: "Studies"
+    url: /studies/
   - title: "Categories"
     url: /categories/
   - title: "Verse Memory"
     url: /tms/
-  - title: "Strips"
+  - title: "Break Room"
     url: /strips/
   - title: "Resources"
     url: /resources/

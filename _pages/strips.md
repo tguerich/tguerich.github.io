@@ -1,5 +1,5 @@
 ---
-title: "Strips"
+title: "Break Room"
 layout: collection
 permalink: /strips/
 collection: strips

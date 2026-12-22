@@ -5,9 +5,9 @@ minimal_mistakes_skin: "air"
 locale: "en-US"
 title: "Tony Guerich"
 title_separator: "|"
-subtitle: "Psalm studies, faith, and the occasional nerdy project"
+subtitle: "Psalm studies, faith, and the occasional interesting project"
 name: "Tony Guerich"
-description: "Articles by Tony Guerich — psalm studies, faith, and the occasional nerdy project."
+description: "Articles by Tony Guerich — psalm studies, faith, and the occasional interesting project."
 url: "https://tguerich.github.io"
 baseurl: ""
 repository: "tguerich/tguerich.github.io"
@@ -17,7 +17,7 @@ search: true
 author:
   name: "Tony Guerich"
   avatar: # "/assets/images/bio-photo.jpg"  (add a photo later if desired)
-  bio: "Retired information systems professional in De Soto, Missouri. Writing about the Psalms, faith, and the occasional nerdy project."
+  bio: "Retired information systems professional in De Soto, Missouri. Writing about the Psalms, faith, and the occasional interesting project."
   location: "De Soto, Missouri"
   links:
     - label: "X"
@@ -75,6 +75,9 @@ collections:
   resources:
     output: true
     permalink: /resources/:title/
+  studies:
+    output: true
+    permalink: /psalm-studies/:name/
 
 defaults:
   - scope:
@@ -106,6 +109,16 @@ defaults:
   - scope:
       path: ""
       type: resources
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      share: false
+      related: true
+      show_date: true
+  - scope:
+      path: ""
+      type: studies
     values:
       layout: single
       author_profile: true

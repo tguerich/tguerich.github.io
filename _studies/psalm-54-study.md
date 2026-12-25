@@ -79,7 +79,7 @@ html[data-theme="dark"] .study-text-table td { border-bottom-color: #3c434d; }
 
 ## Psalm 54 (BSB and Hebrew)
 
-<em>Psalm 54 has a title: For the choirmaster. With stringed instruments. A Maskil of David. When the Ziphites went to Saul and said, “Is David not hiding among us?” In the Hebrew the title takes two verses, so the Hebrew verse numbers run two ahead of the English from verse 2 on: English 54:2 is Hebrew 54:4, and English 54:7 is Hebrew 54:9. The table follows the English numbers, and the Hebrew number is shown beside each Hebrew line.</em><sup id="fnref1"><a href="#fn1">1</a></sup><sup id="fnref2"><a href="#fn2">2</a></sup><sup id="fnref3"><a href="#fn3">3</a></sup>
+<em>Psalm 54 has a title: For the choirmaster. With stringed instruments. A Maskil of David. When the Ziphites went to Saul and said, “Is David not hiding among us?” In the Hebrew the title takes two verses, so the Hebrew verse numbers run two ahead of the English from verse 1 on: English 54:2 is Hebrew 54:4, and English 54:7 is Hebrew 54:9. The table follows the English numbers, and the Hebrew number is shown beside each Hebrew line.</em><sup id="fnref1"><a href="#fn1">1</a></sup><sup id="fnref2"><a href="#fn2">2</a></sup><sup id="fnref3"><a href="#fn3">3</a></sup>
 
 <div class="study-text">
 <table class="study-text-table">

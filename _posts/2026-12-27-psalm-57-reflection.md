@@ -145,7 +145,7 @@ Wait under the shadow of His wings until the danger has passed. He is the One wh
 
 <sup id="fn7"><a href="#fnref7">7</a></sup> Exodus 33:22 (WLC / MorphHB): <bdi lang="he" dir="rtl">וְהָיָה֙ בַּעֲבֹ֣ר כְּבֹדִ֔י וְשַׂמְתִּ֖יךָ בְּנִקְרַ֣ת הַצּ֑וּר וְשַׂכֹּתִ֥י כַפִּ֛י עָלֶ֖יךָ עַד־עָבְרִֽי׃</bdi>. The shared words are <bdi lang="he" dir="rtl">עַד</bdi> and the root <bdi lang="he" dir="rtl">עָבַר</bdi>; the forms differ (<bdi lang="he" dir="rtl">יַעֲבֹ֥ר</bdi> in the psalm, <bdi lang="he" dir="rtl">עָבְרִֽי</bdi> in Exodus).
 
-<sup id="fn8"><a href="#fnref8">8</a></sup> Acts 1:4 (SBLGNT): <span lang="grc">καὶ συναλιζόμενος παρήγγειλεν αὐτοῖς ἀπὸ Ἱεροσολύμων μὴ χωρίζεσθαι, ἀλλὰ περιμένειν τὴν ἐπαγγελίαν τοῦ πατρὸς ἣν ἠκούσατέ μου·.</span> περιμένειν is the present infinitive of <span lang="grc">περιμένω</span>, “to wait for.”
+<sup id="fn8"><a href="#fnref8">8</a></sup> Acts 1:4 (SBLGNT): <span lang="grc">καὶ συναλιζόμενος παρήγγειλεν αὐτοῖς ἀπὸ Ἱεροσολύμων μὴ χωρίζεσθαι, ἀλλὰ περιμένειν τὴν ἐπαγγελίαν τοῦ πατρὸς ἣν ἠκούσατέ μου.</span> περιμένειν is the present infinitive of <span lang="grc">περιμένω</span>, “to wait for.”
 
 <sup id="fn9"><a href="#fnref9">9</a></sup> Luke 24:49 (SBLGNT): <span lang="grc">καὶ ἰδοὺ ἐγὼ ἐξαποστέλλω τὴν ἐπαγγελίαν τοῦ πατρός μου ἐφʼ ὑμᾶς· ὑμεῖς δὲ καθίσατε ἐν τῇ πόλει ἕως οὗ ἐνδύσησθε ἐξ ὕψους δύναμιν.</span> (The edition marks variant readings with critical signs, omitted here.) <span lang="grc">ἕως οὗ</span> means “until.”
 

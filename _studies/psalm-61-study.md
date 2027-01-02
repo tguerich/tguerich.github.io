@@ -193,8 +193,6 @@ The BSB of Hebrews 11:9: <em>“By faith he dwelt in the promised land as a stra
 
 Ephesians 2:19 uses the noun the other way: <em>“Therefore you are no longer strangers and foreigners, but fellow citizens with the saints and members of God’s household,”</em> The Greek for “foreigners” there is <span lang="grc">πάροικοι</span> (paroikoi). And 1 Peter 2:11 calls believers <span lang="grc">πάροικοι</span> still: <em>“Beloved, I urge you, as foreigners and exiles, to abstain from the desires of the flesh, which war against your soul.”</em> The two letters hold both sides of the psalmist’s request: a guest in God’s tent, and a member of His household.
 
-Want to dig in? We could follow <span lang="grc">παροικέω</span> and <span lang="grc">πάροικος</span> through Hebrews 11, Ephesians 2, and 1 Peter, set the Greek of Psalm 61:2–3 beside the Hebrew, where the Septuagint reads “You lifted me up on a rock, You led me” (<span lang="grc">ἐν πέτρᾳ ὕψωσάς με ὡδήγησάς με</span>), or look at the “who will seek them out?” reading of verse 7.
-
 ## Notes
 
 <sup id="fn1"><a href="#fnref1">1</a></sup> English text: Berean Standard Bible (BSB, public domain), from the Free Use Bible API (bible.helloao.org), with its poetic line divisions. All English quotations in this study, including those from the New Testament, are from the BSB. The BSB heading “You Have Heard My Vows” is the editors’ and is not part of the text, so it is not shown.
